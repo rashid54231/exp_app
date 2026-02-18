@@ -1,0 +1,38 @@
+exp_app/
+│
+├── lib/
+│   ├── main.dart
+│   │
+│   ├── core/
+│   │   ├── constants/app_constants.dart
+│   │   ├── theme/app_theme.dart
+│   │   └── utils/helpers.dart
+│   │
+│   ├── models/
+│   │   └── expense_model.dart
+│   │
+│   ├── services/
+│   │   └── database_service.dart
+│   │
+│   ├── providers/
+│   │   └── expense_provider.dart
+│   │
+│   ├── screens/
+│   │   ├── home_screen.dart
+│   │   ├── add_expense_screen.dart
+│   │   ├── edit_expense_screen.dart
+│   │   └── stats_screen.dart
+│   │
+│   ├── widgets/
+│   │   ├── expense_tile.dart
+│   │   └── custom_button.dart
+│   │
+│   └── routes/
+│       └── app_routes.dart
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── pubspec.yaml
+└── README.md
